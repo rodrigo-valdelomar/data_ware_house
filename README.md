@@ -1,2 +1,3 @@
-# data_ware_house
-Creatting a data warehouse from scratch
+# Modern Data Warehouse Project
+
+This is a project to create a modern data warehouse.
